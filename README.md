@@ -45,4 +45,4 @@ JavaScript/
 
 This repository will grow with me throughout B.Tech as I progress from learning basic syntax to developing interactive applications and solving more complex programming problems.
 
-**Understand the logic. Write the code. Make it work.** 🚀
+**Understand the logic. Write the code. Make it work.** 🚀   
